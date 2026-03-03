@@ -1,0 +1,18 @@
+<script>
+  const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxdqnv7hvYQVV5jIXFrd0JT_u8-Ef6jGCi9U9XvkeDYpML9AE6tpAT84wTO8nIyrG-vpw/exec";
+
+  function submitData() {
+    const payload = {
+      name: document.getElementById('name').value,
+      amount: document.getElementById('amount').value
+    };
+
+    fetch(WEB_APP_URL, {
+      method: "POST",
+      body: JSON.stringify(payload)
+    })
+    .then(res => res.json())
+    .then(data => alert("Data Sent to Google Sheet!"))
+    .catch(err => console.error(err));
+  }
+</script>
