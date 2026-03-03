@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <link rel="icon" type="image/png" href="https://i.ibb.co/ZqC6Lpf/Galaxy-Fiber-Logo-350x100pixels.png">
+  <link rel="icon" type="image/png" href="https://i.ibb.co/60M2J7YZ/image.png">
   
   <title>WorkforcePay System</title>
 </head>
@@ -16,10 +16,12 @@
 
   <script>
     window.onload = function() {
+      // Note: Browsers usually require a user click to trigger full-screen.
+      // If this fails, the iframe will still fill the window normally.
       document.querySelector('iframe')
         .requestFullscreen()
         .catch((err) => {
-          console.error('Error attempting to enable full-screen mode:', err.message);
+          console.warn('Full-screen blocked by browser policy; user interaction required.');
         });
     };
   </script>
